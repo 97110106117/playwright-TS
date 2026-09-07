@@ -1,0 +1,167 @@
+what  is automation
+
+why playwright using JavaScript
+- node js - used to develop playwright and in it complete JavaScript code is there
+- node js (Run time env) java (JVM)
+
+what is node js
+- node js is run time env tool which lets you run javascript code outside the browser on your computer
+
+JS can run on web page, but with node js we can do below things:
+- connect database
+-run automation
+- build server
+- reading files
+- create apis
+
+installation:-
+nodejs - command - node -v
+Environment Variable : to recognize node js from any path on your computer
+ 
+VS code (IDE - Integrated Development Evnironment)
+
+java - used for BE
+javascript - used for FE
+both r not same
+-----------------------------------------------------
+JavaScript Keywords
+- All keywords should declared in lower case
+
+1. Variable keyword
+	- var (var a = 7; ==> literal)
+	- let (let a = 7; ==> declaring variable)
+	- const
+
+2. Control flow keywords
+	- if
+	- else
+	- switch
+	- continue
+	- break
+
+3. loop keywords
+	- for
+	- while
+	- do
+
+4.function keywords
+	- function
+	- return
+
+5.Object and class keywords
+	- class
+	- new
+	- extends
+	- this
+	- super
+
+6. Import and Export file/Modules
+	- import
+	- export
+
+7. Error handing keywords
+	- try
+	- catch
+	- finally
+
+8. Async keywords
+	- async
+	- await
+
+9. Common keywords
+	- typeof
+	- delete
+	- in
+--------------------------------------------------------
+
+Naming convention
+1. Variables and Functions -> camelCase
+  - First word is lowercase, next word's first character uppercase
+
+   var age = 10;
+   var getAge = 30'
+   let totalEmployeeCount = 100;
+
+   function calculate() {}
+   function calculateTotal() {}
+
+2. Class -> Pascalcase
+    class Employee {}
+    class EmployeeDetailsCount {}
+
+3. File name - kebab case
+    employee-details.js
+    employee-total-count.js
+
+4. Boolean variable
+    var isValid = true
+    var hasPermission = false
+    let canEdit = true
+
+5.Array
+let numbers = [10,20,30,40]
+--------------------------------------------------------
+comment
+
+1. single line comment : Ctrl + /
+2. multiple line comment : Alt + shift + A 
+3. Documentation comment(js Doc)
+
+//console.log("first comment");
+
+/* console.log("second comment");
+console.log("third comment"); */
+
+/**
+ * console.log("first comment");
+ * 
+ */
+--------------------------------------------------------
+Data Types
+
+Primitive Data Type - (NN,SS,BB,U)
+1.Null
+2.Number
+3.String
+4.Boolen
+5.BigInt
+6.Undefined
+7.Symbol
+
+Non-Primitive Data Type
+- Object
+- Array
+--------------------------------------------------------
+
+GitHub
+-------
+we can push our code in 2 ways
+- git bash
+- vs code
+
+token -
+
+GitHub - application where we push our code  -- remote
+git -( git bash) - window software, we use some git commands to push our code to GitHub  -- local
+---------------
+git  init -to convert your normal project to git local repository
+git status - to check status of changed files
+git add . - this will add files to staging area
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
