@@ -9,7 +9,7 @@ what is node js
 
 JS can run on web page, but with node js we can do below things:
 - connect database
--run automation
+- run automation
 - build server
 - reading files
 - create apis
@@ -147,7 +147,12 @@ git -( git bash) - window software, we use some git commands to push our code to
 git  init -to convert your normal project to git local repository
 git status - to check status of changed files
 git add . - this will add files to staging area
-
+git commit -m ""
+git push origin master
+git pull
+-------------------
+String
+backtick ` => (` ${}${}`)
 
 
 

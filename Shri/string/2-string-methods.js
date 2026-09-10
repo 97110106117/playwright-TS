@@ -35,6 +35,17 @@ for(let i = 0; i <str2.length; i++){
     }
 }
 console.log(`count of vowels : ${count}`); //4
+console.log(`-------------------------------`);
+
+//umanjali
+console.log(str2.indexOf("u"));  //0
+console.log(str2.indexOf("m"));  //1
+console.log(str2.lastIndexOf("a"));  //5
+console.log(str2.lastIndexOf("a"));  //5
+
+
+
+
 
 
 
