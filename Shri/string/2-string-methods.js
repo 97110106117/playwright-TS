@@ -41,7 +41,9 @@ console.log(`-------------------------------`);
 console.log(str2.indexOf("u"));  //0
 console.log(str2.indexOf("m"));  //1
 console.log(str2.lastIndexOf("a"));  //5
-console.log(str2.lastIndexOf("a"));  //5
+console.log(str2.indexOf("a",4));  //5
+console.log(str2.indexOf("v"));     //-1   --> it will not give error where v is not there in my name
+
 
 
 
