@@ -150,18 +150,106 @@ git add . - this will add files to staging area
 git commit -m ""
 git push origin master
 git pull
--------------------
+----------------------------------------------------------------------------
 String
 backtick ` => (` ${}${}`)
+----------------------------------------------------------------------------
+Object
+========
+- Object is a collection of key value pair
+- Object are variable that can store both values and functions
+- values are stored as key: value
+- functions are stored as key: function()
 
+1.Accesing Object Properties
+  1. Dot Notations                                           //console.log(person1.age);
+  2. Using Bracket Notations                                 //console.log(person1["age"]);
 
+2.Objects inside Object (Nested Objects)
+ const myObj = {
+	cars: {
+		car1: "BMW"
+	}
+ }
+            console.log(myObj.cars.car1);
+            console.log(myObj["cars"]["car1"]);
 
+3.Array inside object
+   const myObj = {
+	  name: ["Anjali", "Nayana", "Abhinay"],
+   }
+			console.log(myObj.name[1]);
+			console.log(myObj["name"][1]);
 
+4. Function inside object
+    const myObj = {
+		name: "Anju",
+		start: function (){                              // function stored in variable
+			console.log("function stored in variable");
+		}
+		getAge() {
+			console.log("Function inside object");				
+		}
+	}
+			console.log(myObj.start());
+			console.log(myObj.getAge());
+		
+			console.log(car["start"]());
+			console.log(car["getCountry"]());
 
+5. Add
+	const person = {
+		name: "Anju",
+	}
+		person.city="Pune"                // adding city in object
+		console.log(person);            
 
+6. Update
+		person.city="Solapur";            // updating old city name from outside the object present property
 
+7. delete
+		delete person.city;
 
+8.Check if person is exist
+		const person = {
+			name: "Anju",
+			  age: 1,
+		}
+		let isExist = "age" in person;
+		console.log(person.age);                  // output --> true if present
 
+9.this keyword inside object
+	const person = {
+		name: "Rahul",
+		age: 12,
+		detail: function (){                    // storing function in variable
+			let name: "Anjali",
+			console.log(name);
+			console.log(this.name);
+		}
+		getAge() {  
+			let age: 33;                            // function
+			console.log(this.age); 
+		}
+	}
+		console.log(person.detail());
+		console.log(person.getAge());
+		console.log(person["detail"]());
+		console.log(person["getAge"]());
+
+10.Nested Function inside object
+		const person = {
+		name: "Rahul",
+		age: 12,
+		getAge() {                              // function
+			console.log("function inside object"); 
+
+			function getDetail() {
+				console.log("Nested function inside object");
+			}
+		}
+	}
+		console.log(person.getAge())
 
 
 
