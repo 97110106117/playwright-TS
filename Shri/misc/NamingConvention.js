@@ -1,23 +1,23 @@
 console.log("Naming Convention");
-//variable - camclCase
+//1.variable - camclCase
 var age = 10;
 var getAge = 30;
 let totalEmployeeCount = 100;
 
-//Boolean - is, has,can
+//2.function - camalCase
+function calculate() {}
+function calculateTotal() {}
+
+//3.Boolean - is, has,can
 var isValid = true
 var hasPermission = false
 let canEdit = true
 
-//function - camalCase
-function calculate() {}
-function calculateTotal() {}
-
-//class - Pascal case
+//4.class - Pascal case
 class Employee {}
 class EmployeeDetailsCount {}
 
-// file name - kebab case
+//5.file name - kebab case
 employee-employee-details-count.js
 
 //-----------comment-------

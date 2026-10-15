@@ -4,7 +4,7 @@ let name = "Anjali";
 console.log(name);
 /**
  let -  let is a keyword used to create variable
- name - variable name
+ name - variable name(identifier)
  = - assignment operator
  Anjali - value
  */

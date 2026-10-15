@@ -1,6 +1,12 @@
 what  is automation
+- Automation testing means using tools and scripts to test an
+ application automatically instead of checking everything manually.
 
 why playwright using JavaScript
+- We use JavaScript with Playwright because Node.js provides
+ runtime environment to execute our JavaScript automation 
+	scripts. Similar to how JVM runs Java bytecode, Node.js runs
+ JavaScript code 
 - node js - used to develop playwright and in it complete JavaScript code is there
 - node js (Run time env) java (JVM)
 
