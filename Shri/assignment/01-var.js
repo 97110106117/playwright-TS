@@ -1,6 +1,6 @@
 /**
- * Declar variable using var, let and const
- * store : name(String),age(number),isStudent(boolen)
+ *Q1. Declar variable using var, let and const
+ *    store : name(String),age(number),isStudent(boolen)
  * 
  * print all value using console.log
  */

@@ -9,7 +9,10 @@ console.log(arr.length); // in arr lengthis property not method
 
 console.log("-------------- Array Method ----------------");
 console.log("-------------- Push (Add value at end) ----------------");
-/* push:-- push mutates original value */
+/* push:-
+- push mutates original value 
+- push()
+*/
 
 //arr = [ 10, 20, 30 ]
 arr.push(40);
@@ -17,9 +20,9 @@ arr.push(40);
 //arr = [ 10, 20, 30, 40 ]
 arr.push("anjali", "59");
 
-console.log(arr); //[ 10, 20, 30, 40, 'anjali', '59' ]
+console.log(`Add values at end:- ${arr}`); //[ 10, 20, 30, 40, 'anjali', '59' ]
 
-console.log("--------------- Pop (remove value)---------------");
+console.log("--------------- Pop (remove value at end)---------------");
 //[ 10, 20, 30, 40, 'anjali', '59' ]
 arr.pop();
 console.log(`remove last 1 value:- ${arr}`); //[ 10, 20, 30, 40, 'anjali' ]
@@ -71,11 +74,10 @@ splice:-
  - It mutes the original array
  */
 
+/*------Add single value in array -----*/
 const ar1 = [10, 20, 230, 40, 50];
 
-/*------Add single value in array -----*/
 //startindex, remove, replace
-//ar1 = [10, 20, 230, 40, 50];
 ar1.splice(0, 3, 30);
 console.log(`add single value:- ${ar1}`); // [ 30, 40, 50 ] -- replaced 3 values 10,20,230 with 30
 
