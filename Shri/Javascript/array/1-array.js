@@ -136,3 +136,22 @@ console.log("---------- Include -------------");
 const data3 = [30, 40, 5];
 const d3 = data3.includes(5);
 console.log("Array includes 5 value is true or false :- " + d3); //true
+
+/*---------------------------------------- */
+console.log("--Array methods all in one frame--");
+
+const str = [10, 20, 30, 40, 50];
+str.push(90);
+console.log("push - " + str);
+
+str.pop();
+console.log("pop - " + str);
+
+str.unshift("Anjali");
+console.log("unshift - " + str);
+
+str.shift();
+console.log("shift - " + str);
+
+console.log("slice - " + str.slice(0, 4));
+console.log("splice - " + str.splice(0, 2, 55, 66));

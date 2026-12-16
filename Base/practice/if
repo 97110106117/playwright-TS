@@ -1,0 +1,14 @@
+let y = 30;
+if (true) {
+  let y = 40;
+  console.log(y);
+}
+console.log(y);
+
+let a = 5;
+function test() {
+  let a = 10;
+  console.log(a);
+}
+test();
+console.log(a);

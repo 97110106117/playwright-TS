@@ -16,15 +16,14 @@ console.log(ageShri - ageAnju);
 console.log(ageShri * ageAnju);
 console.log(ageShri / ageAnju);
 console.log(ageShri % ageAnju);
-console.log(ageShri ** ageAnju);  //10240000000000
-
+console.log(ageShri ** ageAnju); //10240000000000
 
 let x = 10;
-console.log(x++);   //x=10 -> 11  
-console.log(++x);   //x=12  
-console.log(x--);   //x=12 -> 11
-console.log(--x);   //x=10
-console.log(x);    //10
+console.log(x++); //x=10 -> 11
+console.log(++x); //x=12
+console.log(x--); //x=12 -> 11
+console.log(--x); //x=10
+console.log(x); //10
 
 console.log("--------------2.Assignment Operator-----------");
 
@@ -37,18 +36,16 @@ console.log("--------------2.Assignment Operator-----------");
 
 let y1 = 5;
 let y2 = 2;
-
- console.log(y1 /= y2);  // y1 = y1 + y2 //7
- console.log(y1 -= y2);  // y1 = y1-y2  // 3
- console.log(y1 *= y2);  
- console.log(y1 /= y2);  
- console.log(y1 %= y2);  
- console.log(y1 **= y2); // 25
- 
+console.log((y1 **= y2)); // 25
+console.log((y1 += y2)); // y1 = y1 + y2 //7
+console.log((y1 -= y2)); // y1 = y1-y2  // 3
+console.log((y1 *= y2));
+console.log((y1 /= y2));
+console.log((y1 %= y2));
 
 console.log("--------------3.Comparsion Operator-----------");
 
-// ==    -> loose check -> coersion - convert string -> number 
+// ==    -> loose check -> coersion - convert string -> number
 // ===    ->  strickly checks types as well
 // !=
 // !==
@@ -60,21 +57,21 @@ console.log("--------------3.Comparsion Operator-----------");
 let z1 = 6;
 //let z2 = 6;
 let z2 = "6";
-console.log(typeof z1);   // number
-console.log(typeof z2);   // string
+console.log(typeof z1); // number
+console.log(typeof z2); // string
 
-console.log(z1 == z2);  //Loose comparsion// true, true => coercion -> string convert into number
+console.log(z1 == z2); //Loose comparsion// true, true => coercion -> string convert into number
 console.log(z1 === z2); //Strict comparsion /// true, false => it will compare type as well
 
-console.log(z1 != z2);  //Loose comparsion// false, false
-console.log(z1 !== z2); //Strict comparsion// false , true 
+console.log(z1 != z2); //Loose comparsion// false, false
+console.log(z1 !== z2); //Strict comparsion// false , true
 
 const p1 = 10;
 const p2 = 20;
-console.log(p1 > p2);  // false
-console.log(p1 < p2);  // true
-console.log(p1 >= p2);  //false
-console.log(p1 <= p2);  // true
+console.log(p1 > p2); // false
+console.log(p1 < p2); // true
+console.log(p1 >= p2); //false
+console.log(p1 <= p2); // true
 
 console.log("--------------4.logical Operator-----------");
 
@@ -88,37 +85,34 @@ const q2 = 20;
 // false, false => false
 // true , false => false
 // false, true => false
-console.log(q1 < q2 && q1 == 10);   // true , true => true
-console.log(q1 > q2 && q1 != 10);   // false , false => false
-console.log(q1 < q2 && q1 != 10);   // true , false => false
-console.log(q1 > q2 && q1 == 10);   // false , true => false
+console.log(q1 < q2 && q1 == 10); // true , true => true
+console.log(q1 > q2 && q1 != 10); // false , false => false
+console.log(q1 < q2 && q1 != 10); // true , false => false
+console.log(q1 > q2 && q1 == 10); // false , true => false
 
 console.log("--------------5.Ternary Operator-----------");
 
 let age = 20;
 
-if(age > 18){
-    console.log(
-        "Major"
-    );
-}else {
-    console.log("Minor");
-
+if (age > 18) {
+  console.log("Major");
+} else {
+  console.log("Minor");
 }
 
 //------5.Ternary Operator ways ----------------
 age >= 18 ? console.log("Major") : console.log("Minor");
-let ageStatus = age >=18 ? "Major" : "Minor";
+let ageStatus = age >= 18 ? "Major" : "Minor";
 console.log(ageStatus);
 
-console.log("--------Type of Operator-------");
+console.log("--------typeOf Operator-------");
 
-console.log(typeof "Anju");                     // string
-console.log(typeof 123);                        // number
-console.log(typeof new String("anjali"));       //Object
+console.log(typeof "Anju"); // string
+console.log(typeof 123); // number
+console.log(typeof new String("anjali")); //Object
 
 console.log("-------- + Operator-------");
-console.log("1" + 2 + 3);  // 15
+console.log("1" + 2 + 3); // 15
 
 console.log("-------- - * / Operator-------");
 
@@ -134,6 +128,3 @@ console.log(0 === false); //false
 
 // == does type coercion
 // === does Strick comparsion(value + type)
-
-
-

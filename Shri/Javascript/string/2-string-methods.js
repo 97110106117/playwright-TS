@@ -48,6 +48,9 @@ console.log(str2.lastIndexOf("a")); //5
 console.log(str2.indexOf("a", 4)); //5
 console.log(str2.indexOf("v")); //-1   --> it will not give error where v is not there in my name
 
+console.log(`-------------- Substring -----------------`);
+let name1 = "Anjali";
+name1 = name1.substring(0,3); ' 
 console.log(`-------------- Extract number from string -----------------`);
 let num = "$1,23,45,00";
 let num1 = num.replace(/[^0-9]/g,"");

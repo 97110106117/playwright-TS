@@ -10,9 +10,8 @@ async function displayData() {
   console.log("A");
 
   let result = await getData();
-
+  
   console.log(result);
   console.log("B");
 }
-
 displayData();
