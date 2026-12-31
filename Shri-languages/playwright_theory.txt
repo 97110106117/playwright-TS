@@ -264,3 +264,6 @@ Object
 
 
 
+--------------------------------------------
+playwright
+command to install playwright : - npm init playwright@latest
